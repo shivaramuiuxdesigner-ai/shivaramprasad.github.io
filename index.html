@@ -42,10 +42,10 @@
                     intuitive.<br>
                     Let's turn your ideas into user-centered solutions that drive results and delight users.</p>
                 <div class="cta-buttons">
-                    <button class="btn primary" onclick="showSection('projects')">
+                    <button class="btn primary" onclick="showSection('#projects')">
                         <i class="fas fa-eye"></i> View Project
                     </button>
-                    <button class="btn secondary" onclick="showSection('contact')">
+                    <button class="btn secondary" onclick="showSection('#contact')">
                         <i class="fas fa-envelope"></i> Get in Touch
                     </button>
                 </div>
@@ -85,8 +85,7 @@
         <div class="about-main">
             <!-- Left: Profile, Certifications, and Quick Background -->
             <aside class="about-profile">
-                <img src="myprofile.png"
-                    alt="Ram UI/UX Designer" class="about-avatar">
+                <img src="myprofile.png" alt="Ram UI/UX Designer" class="about-avatar">
                 <h2>Ram <span class="about-tag role">UI/UX Designer</span></h2>
                 <div class="about-background">
                     <h4>Background</h4>
@@ -176,21 +175,25 @@
     </section>
 
 
-<section id="contact" class="contact-visual">
-    <h2>Let Get Connected</h2>
-  <div class="contact-icons">
-    <a href="mailto:shivaram.uiux.designer@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
-    <a href="https://linkedin.com/in/shivaramprasaduiuxdesigner" class="contact-btn linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
-    <a href="https://wa.me/+918121602003" class="contact-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-    <a href="https://t.me/yourtelegram" class="contact-btn telegram"><i class="fab fa-telegram-plane"></i> Telegram</a>
-  </div>
-  <form class="contact-form">
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
-    <textarea placeholder="Your Message" required></textarea>
-    <button type="submit" class="btn primary">Send</button>
-  </form>
-</section>
+    <section id="contact" class="contact-visual">
+        <h2>Let Get Connected</h2>
+        <div class="contact-icons">
+            <a href="mailto:shivaram.uiux.designer@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i>
+                Email</a>
+            <a href="https://linkedin.com/in/shivaramprasaduiuxdesigner" class="contact-btn linkedin"><i
+                    class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://wa.me/+918121602003" class="contact-btn whatsapp"><i class="fab fa-whatsapp"></i>
+                WhatsApp</a>
+            <a href="https://t.me/yourtelegram" class="contact-btn telegram"><i class="fab fa-telegram-plane"></i>
+                Telegram</a>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary">Send</button>
+        </form>
+    </section>
 
     <script>
         function showSection(sectionId) {
@@ -201,6 +204,14 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
+    </script>
+    <script>
+        function showSection(sectionId) {
+            const target = document.querySelector(sectionId);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
     </script>
 
 
