@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+</head>
+
+<body>
+  <img src="a.png" alt="Frame 1">
+  <img src="b.png" alt="Frame 1">
+  <img src="c.png" alt="Frame 2">
+  <img src="d.png" alt="Frame 2">
+  <img src="e.png" alt="Frame 2">
+  <img src="f.png" alt="Frame 2">
+  <img src="g.png" alt="Frame 2">
+  <img src="h.png" alt="Frame 2">
+  <img src="i.png" alt="Frame 2">
+  <img src="ds.png" alt="Frame 2">
+  <img src="j.png" alt="Frame 2">
+  <img src="k.png" alt="Frame 2">
+  <img src="l.png" alt="Frame 2">
+  <img src="m.png" alt="Frame 2">
+  <img src="n.png" alt="Frame 2">
+  <img src="o.png" alt="Frame 2">
+  <img src="p.png" alt="Frame 2">
+  <img src="q.png" alt="Frame 2">
+  <img src="r.png" alt="Frame 2">
+  <img src="s.png" alt="Frame 2">
+  <img src="t.png" alt="Frame 2">
+
+
+  <section>
+    <div class="figma-embed-wrapper">
+      <h2 class="prototype-heading">Test Prototype</h2>
+      <iframe
+        src="https://embed.figma.com/proto/ZmQblEMw5YJt2RW3Aw5rXg/Nutrimeals?page-id=57%3A4974&node-id=74-1736&p=f&viewport=456%2C-72%2C0.1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=74%3A1736&embed-host=share"
+        allowfullscreen style="border:none;" class="figma-embed-iframe"></iframe>
+    </div>
+  </section>
+
+  <section class="thankyou-connect-section">
+    <div class="thankyou-card">
+      <h2>Thank You for Watching!</h2>
+      <p>
+        If my work and approach impressed you, let’s connect and collaborate.<br>
+        I’d love to help shape your next digital project.
+      </p>
+    </div>
+    <form class="connect-form" id="connectForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="4" placeholder="Describe your role or project, or just say 'hello'!"
+        required></textarea>
+      <button type="submit">Let's Get Connected</button>
+    </form>
+    </br>
+    <div class="contact-icons">
+      <a href="mailto:shivaram.uiux.designer@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+      <a href="https://linkedin.com/in/shivaramprasaduiuxdesigner" class="contact-btn linkedin"><i class="fab fa-linkedin"></i>
+        LinkedIn</a>
+      <a href="https://wa.me/+918121602003" class="contact-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Back to Home/Projects Floating Button -->
+  <a href="#portfolio-home" id="backToPortfolioBtn" title="Back to Portfolio">
+    <span>🏠</span>
+  </a>
+
+  <!-Scroll to Top Button -->
+    <button onclick="scrollToTop()" id="scrollTopBtn" title="Go to top">▲</button>
+
+    <!-Back to Portfolio / Home Button-->
+      <a href="#portfolio-home" id="backToPortfolioBtn" title="Back to Portfolio">🏠</a>
+
+
+
+      <script>
+        // Show buttons after user scrolls down 150px
+        window.onscroll = function () { toggleButtons() };
+
+        function toggleButtons() {
+          const scrollTopBtn = document.getElementById("scrollTopBtn");
+          const backToPortfolioBtn = document.getElementById("backToPortfolioBtn");
+          if (document.body.scrollTop > 150 || document.documentElement.scrollTop > 150) {
+            scrollTopBtn.classList.add("show");
+            backToPortfolioBtn.classList.add("show");
+          } else {
+            scrollTopBtn.classList.remove("show");
+            backToPortfolioBtn.classList.remove("show");
+          }
+        }
+
+        // Smooth scroll to top
+        function scrollToTop() {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+      </script>
+
+      <script>
+        document.getElementById('connectForm').onsubmit = function (e) {
+          e.preventDefault();
+          alert("Thank you for reaching out! I'll be in touch soon.");
+          this.reset();
+        };
+
+      </script>
+
+</body>
+
+</html>

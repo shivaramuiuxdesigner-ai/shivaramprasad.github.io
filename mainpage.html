@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ram • UI/UX Designer Portfolio</title>
+    <link rel="stylesheet" href="page.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body>
+    <!-- Navbar with Animated Logo -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-anim">R</span>am <span class="dot">•</span> <span class="title">UI/UX Designer</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="A4 - 1.pdf" class="btn nav-btn resume" target="_blank">Resume</a>
+                <a href="https://linkedin.com/in/shivaramprasaduiuxdesigner" class="btn nav-btn linkedin"
+                    target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="animated-text">Hi, I’m Shiva Ram Prasad 👋</h1>
+                <h2>UI/UX Designer focused on crafting beautiful, strategic, and memorable digital experiences.</h2>
+                <p>I blend creativity with strategy to deliver apps and products that are simple, engaging, and
+                    intuitive.<br>
+                    Let's turn your ideas into user-centered solutions that drive results and delight users.</p>
+                <div class="cta-buttons">
+                    <button class="btn primary" onclick="showSection('projects')">
+                        <i class="fas fa-eye"></i> View Project
+                    </button>
+                    <button class="btn secondary" onclick="showSection('contact')">
+                        <i class="fas fa-envelope"></i> Get in Touch
+                    </button>
+                </div>
+
+            </div>
+            <div class="hero-image">
+                <img src="myprofile.png" alt="UI Designer Avatar" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>Featured Projects</h2>
+        <div class="project-card">
+            <div class="project-image animated-img">
+                <img src="logo.png" alt="NutriMeals App UI" />
+            </div>
+            <div class="project-info">
+                <h3>NutriMeals</h3>
+                <p>
+                    NutriMeals is a mobile app designed to make healthy eating effortless and personalized.<br>
+                    The app lets users order nutrient-rich meals, customize dishes by fitness goals, and track daily
+                    nutrition—all via an intuitive interface.<br>
+                    With flexible subscriptions and modern UI, NutriMeals empowers mindful, seamless food ordering.
+                </p>
+                <div class="project-buttons">
+                    <a href="nutrimealspage.html" class="btn project-btn primary">View Case Study</a>
+                    <a href="demo-nutrimeals.html" class="btn project-btn secondary">View prototype</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-noscroll">
+        <h2>About Me</h2>
+        <div class="about-main">
+            <!-- Left: Profile, Certifications, and Quick Background -->
+            <aside class="about-profile">
+                <img src="myprofile.png"
+                    alt="Ram UI/UX Designer" class="about-avatar">
+                <h2>Ram <span class="about-tag role">UI/UX Designer</span></h2>
+                <div class="about-background">
+                    <h4>Background</h4>
+                    <p>
+                        Electronics & Communication Engineer turned designer.<br>
+                        I blend a structured, analytical mindset with deep creativity and empathy. My journey includes
+                        mobile and web UI/UX for startups and brands across tech and wellness.
+                    </p>
+                </div>
+                <div class="about-cert-group">
+                    <div class="cert-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg"
+                            alt="Google certificate" />
+                        <span>Google UX Design<br>Professional Certificate<br><em>2025</em></span>
+                    </div>
+                    <div class="cert-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Udemy_logo.png"
+                            alt="Udemy certificate" />
+                        <span>UI/UX Masterclass Udemy<br><em>2025</em></span>
+                    </div>
+                </div>
+            </aside>
+            <!-- Right: Story, Mission, Skills, Approach, Interests -->
+            <div class="about-stacked">
+                <div class="about-card about-story">
+                    <div class="about-card-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>My Story & Mission</h3>
+                    <p>
+                        I help startups and brands craft beautiful, user-loved digital products. Every product I design
+                        aims to be simple, delightful, and genuinely useful—making technology accessible and enjoyable
+                        for real people. I believe in research-driven strategy and rapid prototyping that unlocks
+                        creative, practical solutions.
+                    </p>
+                </div>
+                <div class="about-card about-approach">
+                    <div class="about-card-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3>Design Approach</h3>
+                    <p>
+                        My process blends deep user research, rapid prototyping, clear communication, and collaborative
+                        feedback. I strive for pixel-perfect results that solve real problems and tell impactful
+                        stories.
+                    </p>
+                </div>
+                <div class="about-card about-skills">
+                    <div class="about-card-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>UI/UX Skills</h3>
+                    <ul class="skills-list">
+                        <li>Layout & Visual Design</li>
+                        <li>Typography & Color</li>
+                        <li>Iconography</li>
+                        <li>Responsive Design & Grids</li>
+                        <li>Design Systems</li>
+                        <li>Component-Based Design</li>
+                        <li>Wireframing (low/mid fidelity)</li>
+                        <li>High-Fidelity Prototyping</li>
+                        <li>Microinteractions & motion</li>
+                        <li>User Research, Persona, Journey Mapping</li>
+                        <li>Usability & A/B Testing</li>
+                        <li>Accessibility (WCAG)</li>
+                    </ul>
+                </div>
+                <div class="about-card about-projects">
+                    <div class="about-card-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Standout Projects</h3>
+                    <p>
+                        NutriMeals (healthy eating app), SaaS dashboards for growing tech companies.
+                    </p>
+                </div>
+                <div class="about-card about-collab">
+                    <div class="about-card-icon"><i class="fas fa-users"></i></div>
+                    <h3>Collaboration & Impact</h3>
+                    <p>
+                        Across every team I fuel open collaboration, offer constructive feedback, and deliver
+                        pixel-perfect solutions. Great design should spark engagement and help brands succeed.
+                    </p>
+                </div>
+                <div class="about-card about-personal">
+                    <div class="about-card-icon"><i class="fas fa-shapes"></i></div>
+                    <h3>Interests</h3>
+                    <p>
+                        When not designing: I explore new trends, experiment in Figma, and love mixing colors, type, and
+                        motion for memorable interactions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<section id="contact" class="contact-visual">
+    <h2>Let Get Connected</h2>
+  <div class="contact-icons">
+    <a href="mailto:shivaram.uiux.designer@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i> Email</a>
+    <a href="https://linkedin.com/in/shivaramprasaduiuxdesigner" class="contact-btn linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://wa.me/+918121602003" class="contact-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    <a href="https://t.me/yourtelegram" class="contact-btn telegram"><i class="fab fa-telegram-plane"></i> Telegram</a>
+  </div>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn primary">Send</button>
+  </form>
+</section>
+
+    <script>
+        function showSection(sectionId) {
+            document.querySelectorAll('.main-section').forEach(function (s) {
+                s.style.display = 'none';
+            });
+            document.getElementById(sectionId).style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+    </script>
+
+
+</body>
+
+</html>
